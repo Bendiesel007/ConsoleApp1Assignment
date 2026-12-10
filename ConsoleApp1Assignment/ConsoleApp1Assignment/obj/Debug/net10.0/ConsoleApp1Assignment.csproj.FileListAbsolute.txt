@@ -1,0 +1,17 @@
+C:\Users\BEN\Desktop\InsuranceProgram\ConsoleApp1Assignment\ConsoleApp1Assignment\bin\Debug\net10.0\ConsoleApp1Assignment.exe
+C:\Users\BEN\Desktop\InsuranceProgram\ConsoleApp1Assignment\ConsoleApp1Assignment\bin\Debug\net10.0\ConsoleApp1Assignment.deps.json
+C:\Users\BEN\Desktop\InsuranceProgram\ConsoleApp1Assignment\ConsoleApp1Assignment\bin\Debug\net10.0\ConsoleApp1Assignment.runtimeconfig.json
+C:\Users\BEN\Desktop\InsuranceProgram\ConsoleApp1Assignment\ConsoleApp1Assignment\bin\Debug\net10.0\ConsoleApp1Assignment.runtimeconfig.dev.json
+C:\Users\BEN\Desktop\InsuranceProgram\ConsoleApp1Assignment\ConsoleApp1Assignment\bin\Debug\net10.0\ConsoleApp1Assignment.dll
+C:\Users\BEN\Desktop\InsuranceProgram\ConsoleApp1Assignment\ConsoleApp1Assignment\bin\Debug\net10.0\ConsoleApp1Assignment.pdb
+C:\Users\BEN\Desktop\InsuranceProgram\ConsoleApp1Assignment\ConsoleApp1Assignment\obj\Debug\net10.0\ConsoleApp1Assignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BEN\Desktop\InsuranceProgram\ConsoleApp1Assignment\ConsoleApp1Assignment\obj\Debug\net10.0\ConsoleApp1Assignment.AssemblyInfoInputs.cache
+C:\Users\BEN\Desktop\InsuranceProgram\ConsoleApp1Assignment\ConsoleApp1Assignment\obj\Debug\net10.0\ConsoleApp1Assignment.AssemblyInfo.cs
+C:\Users\BEN\Desktop\InsuranceProgram\ConsoleApp1Assignment\ConsoleApp1Assignment\obj\Debug\net10.0\ConsoleApp1Assignment.csproj.CoreCompileInputs.cache
+C:\Users\BEN\Desktop\InsuranceProgram\ConsoleApp1Assignment\ConsoleApp1Assignment\obj\Debug\net10.0\ConsoleApp1Assignment.sourcelink.json
+C:\Users\BEN\Desktop\InsuranceProgram\ConsoleApp1Assignment\ConsoleApp1Assignment\obj\Debug\net10.0\ConsoleApp1Assignment.dll
+C:\Users\BEN\Desktop\InsuranceProgram\ConsoleApp1Assignment\ConsoleApp1Assignment\obj\Debug\net10.0\refint\ConsoleApp1Assignment.dll
+C:\Users\BEN\Desktop\InsuranceProgram\ConsoleApp1Assignment\ConsoleApp1Assignment\obj\Debug\net10.0\ConsoleApp1Assignment.pdb
+C:\Users\BEN\Desktop\InsuranceProgram\ConsoleApp1Assignment\ConsoleApp1Assignment\obj\Debug\net10.0\ConsoleApp1Assignment.genruntimeconfig.cache
+C:\Users\BEN\Desktop\InsuranceProgram\ConsoleApp1Assignment\ConsoleApp1Assignment\obj\Debug\net10.0\ref\ConsoleApp1Assignment.dll
+C:\Users\BEN\Desktop\InsuranceProgram\ConsoleApp1Assignment\ConsoleApp1Assignment\obj\Debug\net10.0\ConsoleA.DA1D47B4.Up2Date
